@@ -1,36 +1,60 @@
-## Hi, I'm Som Kashyap
+# Hey, I'm Som Kashyap 👋
 
-### 🔵About
+### Computer Science Engineering Student | Backend Developer | Problem Solver
 
-I'm a 2nd year Computer Science & Engineering undergrad at Maharaja Agrasen Institute Of Technology, Delhi.  
-My current aim is to build strong programming fundamentals and problem-solving skills.  
+I'm a Computer Science undergraduate interested in building software, understanding how systems work, and solving problems through code.
 
-I'm currently learning and building projects across the following domains:-  
+Currently focused on **Backend Development, Data Structures & Algorithms, and Software Engineering.**
 
-- C++ (console applications / database projects / DSA)
-- Frontend (HTML / CSS / JavaScript )
-- Backend (Node.js / Express.js / MongoDB)
-- Graphics Programming (2D games using C++ and SFML)
+### 🛠️ Tech Stack
 
-### 🟢Projects
+**Languages**
+- C
+- C++
+- JavaScript
 
-#### 🌐Web Development
-- Expense Tracker
-- Array Visualizer
-- Stack Visualizer
-- Portfolio Website
+**Frontend**
+- HTML
+- CSS
+- JavaScript
 
-#### 🎮Graphics Programming
-- Particle Playground
-- Pong game
-- Space Warz game
-- Operation Iron Wall game
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- JWT Authentication
 
-#### 👨🏻‍💻C++
-- User Management System (C++ / MySQL)
+**Tools**
+- Git & GitHub
+- Postman
+- VS Code
 
-### 🟡Connect With Me
-- 📧Email: somkashyap0123@gmail.com
+### 🚀 Projects
 
-- 💼Linkedin: https://www.linkedin.com/in/som-kashyap-716918375/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsTlfitd5QLylHmParIlQLg%3D%3D
+- **Particle Playground** – A C++ and SFML-based particle simulation featuring interactive physics and gravity controls.
+- **Task Manager Backend** – A RESTful backend application built with Node.js, Express and MongoDB, featuring authentication and task management.
+- **Expense Tracker** – A vanilla JavaScript application for tracking expenses.
+- **C Quiz Simulator** – A C-based quiz application with user, admin, question and history management.
 
+### 📚 Currently Learning
+
+- Backend Engineering and API Development
+- Data Structures & Algorithms
+- Database Management
+- Building scalable and maintainable applications
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+### 📫 Connect With Me
+
+- GitHub: [@Som-Kashyap](https://github.com/Som-Kashyap)
+- LinkedIn: [Som-Kashyap](linkedin.com/in/som-kashyap-716918375)
+
+---
+
+*Learning, building, debugging, and improving — one commit at a time.*
