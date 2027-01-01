@@ -53,7 +53,7 @@ Currently focused on **Backend Development, Data Structures & Algorithms, and So
 ### 📫 Connect With Me
 
 - GitHub: [@Som-Kashyap](https://github.com/Som-Kashyap)
-- LinkedIn: (linkedin.com/in/som-kashyap-716918375)
+- LinkedIn: [linkedin.com/in/som-kashyap-716918375]
 
 ---
 
