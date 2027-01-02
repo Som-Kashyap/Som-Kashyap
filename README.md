@@ -44,6 +44,10 @@ Currently focused on **Backend Development, Data Structures & Algorithms, and So
 - Database Management
 - Building scalable and maintainable applications
 
+### LeetCode Stats
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Som_Kashyap01?theme=dark&ext=activity)](https://leetcode.com/Som_Kashyap01/)
+
 ### 📊 GitHub Stats
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Som-Kashyap&show_icons=true&theme=tokyonight)
